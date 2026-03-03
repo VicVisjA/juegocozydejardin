@@ -37,3 +37,9 @@ No dependencies or installation required.
 ---
 
 This project showcases front-end fundamentals including animation systems, procedural graphics, interactive UI design, real-time state management, and browser audio integration.
+
+
+
+https://github.com/user-attachments/assets/26038c9c-a731-4d82-9032-e8c97cc60f4a
+
+
